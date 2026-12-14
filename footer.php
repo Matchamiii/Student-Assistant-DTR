@@ -1,0 +1,1 @@
+</main></div><footer class="footer">Student Assistant Daily Time Record (DTR) and Attendance Monitoring System</footer></body></html>
